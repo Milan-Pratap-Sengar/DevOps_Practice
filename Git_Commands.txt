@@ -1,0 +1,42 @@
+Git Commands :
+
+1. git init --> to initialize a git
+output : Initialized empty Git repository in C:/Users/milan/Desktop/DevOps/Git LifeCycle/.git/
+
+2. git add File2.py --> to track changes of File2.py only 
+output : It will track File2.py only
+
+3. git status --> to check the status of all the files in the working directory
+output : Changes to be committed:
+  	(use "git rm --cached <file>..." to unstage)
+        new file:   File2.py
+
+	Untracked files:
+  	(use "git add <file>..." to include in what will be committed)
+        File1.py
+        File3.py
+        Notes.txt
+
+4. git add . --> to track changes in every files of the working directory
+5. git rm --cached File2.py --> to untrack/unstage the File2.py file
+6. git commit -m "This is my First Commit" --> To commit the changes from staging area
+output : [master (root-commit) aef0b70] This is my First Commit
+ 	1 file changed, 0 insertions(+), 0 deletions(-)
+ 	create mode 100644 File2.py
+7. git config --global user.email "milanpratap1407@gmail.com" --> In case you commit for the first time, it is used to create your global identity
+8. git config --global user.name "Milan Pratap Sengar" --> --> In case you commit for the first time, it is used to create your global identity
+Note : If you remove --global from the command, it will create your identity only for the current working directory.. If you create another directory, you need to create your identity again.
+
+9. git remote add origin "https://github.com/Milan-Pratap-Sengar/DevOps_1.git" --> to connect your local repository with the remote repository(generally hosted on GitHub)
+10. git push origin master : to push the changes/commits to the remote repository
+Note : You might receive an error like Invalid username/token or access denied etc.
+	It means your Authentication token has expired. To solve it, Simply go to Github->Settings->Developers settings->Personal access tokens->Fine Grained tokens
+	Here, you can generate the tokens for specific time and specific repository
+	Also, while generating the token, you must select "read & write" access to "contents" in permissions section.
+if you re-run the push command, you can see a popup alert to connect with GitHub, select "token" and paste the generated token here to push the commit
+
+Note : You will always see the last commit time, not your push time...so if you last commit 1 hour ago, you can see the commit time also 1 hour ago even if you pushed it to GitHub just now. 
+
+11. git clone https://github.com/Milan-Pratap-Sengar/DevOps_1.git --> to clone the repository from the specified path to the local system
+12. git branch b1 --> to create 'b1' branch
+13. git checkout b1 --> to switch to 'b1' branch
